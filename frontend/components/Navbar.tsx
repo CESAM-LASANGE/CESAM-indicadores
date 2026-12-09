@@ -98,12 +98,12 @@ export function Navbar({ apiUrl }: NavbarProps) {
       <div className="mx-auto flex h-[60px] max-w-7xl items-center justify-between gap-4 px-4 md:h-[72px] md:px-6 lg:px-8">
         <Link href="/" className="flex shrink-0 items-center" aria-label="Observatório de Saneamento, página inicial" onClick={fecharTudo}>
           <Image
-            src="/brand/observatorio-saneamento.svg"
+            src="/brand/observatorio-saneamento-compacta.svg"
             alt="Observatório de Saneamento"
-            width={272}
-            height={56}
+            width={824}
+            height={220}
             priority
-            className="h-9 w-auto max-w-[11rem] md:h-11 md:max-w-[14rem]"
+            className="h-9 w-auto md:h-11"
           />
         </Link>
 

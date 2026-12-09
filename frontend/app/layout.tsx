@@ -87,9 +87,9 @@ export default function RootLayout({
                 <Image
                   src="/brand/observatorio-saneamento.svg"
                   alt="Observatório de Saneamento"
-                  width={288}
-                  height={64}
-                  className="h-12 w-auto max-w-[14rem]"
+                  width={824}
+                  height={220}
+                  className="h-16 w-auto"
                 />
                 <p className="mt-3 max-w-sm text-sm leading-[22px] text-ms-muted">
                   Plataforma do Centro de Estudos em Saneamento Ambiental (CESAM/UEMS) para consulta, comparação e

@@ -61,7 +61,7 @@ export default async function Home() {
         <div className="relative mx-auto grid max-w-7xl gap-8 px-4 py-8 md:px-6 md:py-12 lg:grid-cols-[minmax(0,1fr)_20rem] lg:items-start lg:px-8">
           <div className="max-w-3xl">
             <p className="eyebrow">
-              <Image src="/brand/cesam-symbol.svg" alt="" width={16} height={16} aria-hidden="true" />
+              <Image src="/brand/observatorio-simbolo.svg" alt="" width={16} height={16} aria-hidden="true" />
               Observatório de Saneamento · CESAM
             </p>
             <h1 className="t-display mt-4 max-w-[22ch] text-ms-ink">
